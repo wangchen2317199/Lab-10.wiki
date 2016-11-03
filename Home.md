@@ -14,7 +14,13 @@ None.
 # Brief description about your implement:
 A REST services system using the MongoDB withing CRUD operations, the user can signup and login, update their password and delete their Account. A simple expense suggestion system has been attached.
 The application has been deployed on the Amazon.
+Amazon link:
+http://wangmingzhitu.s3-website-us-east-1.amazonaws.com/www/index.html#/tab/dash
 
 # Screen shot:
-
 https://github.com/wangchen2317199/Lab-10/tree/master/Screenshots
+![Login](https://github.com/wangchen2317199/Lab-10/blob/master/Screenshots/Login.png)
+![Register](https://github.com/wangchen2317199/Lab-10/blob/master/Screenshots/Register.png)
+![Expensemanagement](https://github.com/wangchen2317199/Lab-10/blob/master/Screenshots/Expensemanagement.png)
+![Update1](https://github.com/wangchen2317199/Lab-10/blob/master/Screenshots/Update1.png)
+![Update2](https://github.com/wangchen2317199/Lab-10/blob/master/Screenshots/Update2.png)
