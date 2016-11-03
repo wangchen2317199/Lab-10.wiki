@@ -1,4 +1,4 @@
-# # Welcome to the Lab-10 wiki!
+# Welcome to the Lab-10 wiki!
 
 # Lab assignment:
 * 1.Create REST services for CRUD operation in MongoDB. 
