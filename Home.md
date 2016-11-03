@@ -9,11 +9,11 @@
 * 3.Deploy your application on to Amazon instance and share the URL.
 
 # Questions:
-
 None.
 
 # Brief description about your implement:
-
+A REST services system using the MongoDB withing CRUD operations, the user can signup and login, update their password and delete their Account. A simple expense suggestion system has been attached.
+The application has been deployed on the Amazon.
 
 # Screen shot:
 
